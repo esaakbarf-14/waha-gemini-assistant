@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
@@ -12,7 +13,16 @@
   "type": "commonjs",
   "dependencies": {
     "@google/genai": "^2.17.1",
+    "axios": "^1.19.0",
     "dotenv": "^17.4.2",
     "express": "^5.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/esaakbarf-14/waha-gemini-assistant.git"
+  },
+  "bugs": {
+    "url": "https://github.com/esaakbarf-14/waha-gemini-assistant/issues"
+  },
+  "homepage": "https://github.com/esaakbarf-14/waha-gemini-assistant#readme"
 }
